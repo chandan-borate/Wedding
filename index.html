@@ -1455,7 +1455,7 @@
     function num(n) { return lang == "mr" ? dg(n) : String(n) }
     var T = {
       en: {
-        tap: "Tap to open", shubh: "Shubh Vivah", invite: "Together with their families, invite you", n1: "Chandan", n2: "Manali", city: "Wai, Maharashtra",
+        tap: "Tap to open", shubh: "Shubh Vivah", invite: "Together with their families, invite you", n1: "Chandan", n2: "Manali", city: "Dhanashri Mangal Karyalay, Wai, Maharashtra",
         bless: "Two hearts, two families, one beautiful beginning — we seek your blessings.", dday: "10", dow: "Thursday", dmon: "December 2026", dtime: "5:05 PM",
         cdh: "Counting down", momh: "Our moments", pzh: "Complete the puzzle!", pzs: "Drag the two halves together to join their hands.", pzl: "🔒 Join them to unlock 4 more photos", pzg: "Drag to join", venh: "Wedding Venue", venn: "The Marriage Hall", vent: "Tap to open in Google Maps", venb: "Open in Google Maps", vdt: "10 December 2026 · 5:05 PM", pzd: "Together, forever ♥", cap3: "Every moment with you", cap4: "Love and laughter, always", cap5: "Together, always", cap1: "Two souls, one journey", days: "Days", hrs: "Hours", min: "Minutes", sec: "Seconds", evh: "Celebrations", swipe: "Swipe for more events",
         rsvph: "Will you be there?", yes: "Joyfully attending", no: "Sorry, can't make it", reply: "Reply on WhatsApp", name: "Your name",
@@ -1465,7 +1465,7 @@
         msg: function (n, a, c) { return "Namaste! This is " + n + ". " + (a == "yes" ? "I will joyfully attend" : "Sadly, I won't be able to attend") + " Chandan & Manali's wedding on 10 December 2026 in Wai." + (a == "yes" ? " Guests: " + c + "." : "") + " Best wishes!" }
       },
       mr: {
-        tap: "उघडण्यासाठी टॅप करा", shubh: "शुभ विवाह", invite: "आपणास सस्नेह निमंत्रण", n1: "चंदन", n2: "मनाली", city: "वाई, महाराष्ट्र",
+        tap: "उघडण्यासाठी टॅप करा", shubh: "शुभ विवाह", invite: "आपणास सस्नेह निमंत्रण", n1: "चंदन", n2: "मनाली", city: "धनश्री मंगल कार्यालय, वाई, महाराष्ट्र",
         bless: "दोन मने, दोन कुटुंबे आणि एक सुंदर नवी सुरुवात — आपले आशीर्वाद सोबत असू द्या.", dday: "१०", dow: "गुरुवार", dmon: "डिसेंबर २०२६", dtime: "सायंकाळी ५:०५ वा.",
         cdh: "शुभमुहूर्तापर्यंत उरलेला वेळ", momh: "आमचे सुंदर क्षण", pzh: "कोडे सोडवा!", pzs: "दोन्ही भाग एकमेकांकडे ओढून त्यांचे हात जोडा.", pzl: "🔒 जोडल्यावर ४ आणखी फोटो उघडतील", pzg: "ओढून जोडा", venh: "विवाह स्थळ", venn: "मंगल कार्यालय", vent: "गुगल मॅप्समध्ये उघडण्यासाठी टॅप करा", venb: "गुगल मॅप्सवर मार्ग पहा", vdt: "१० डिसेंबर २०२६ · सायंकाळी ५:०५ वा.", pzd: "कायम एकत्र ♥", cap3: "प्रत्येक क्षण तुझ्यासोबत", cap4: "प्रेम आणि हास्य, नेहमीच", cap5: "नेहमी एकत्र", cap1: "दोन मने, एक प्रवास", days: "दिवस", hrs: "तास", min: "मिनिटे", sec: "सेकंद", evh: "कार्यक्रम", swipe: "आणखी कार्यक्रम पाहण्यासाठी सरकवा",
         rsvph: "तुम्ही येणार ना?", yes: "आनंदाने येणार", no: "क्षमस्व, येता येणार नाही", reply: "व्हॉट्सॲपवर कळवा", name: "तुमचे नाव",
@@ -1476,8 +1476,8 @@
       }
     };
     var EVENTS = [{
-      en: { name: "Haldi", date: "10 December 2026", time: "11:35 AM", venue: "Wai, Maharashtra", dress: "Traditional dress code" },
-      mr: { name: "हळद", date: "१० डिसेंबर २०२६", time: "सकाळी ११:३५ वा.", venue: "वाई, महाराष्ट्र", dress: "पारंपरिक पोशाख" },
+      en: { name: "Haldi", date: "10 December 2026", time: "11:35 AM", venue: "Dhanashri Mangal Karyalay, Wai, Maharashtra", dress: "Traditional dress code" },
+      mr: { name: "हळद", date: "१० डिसेंबर २०२६", time: "सकाळी ११:३५ वा.", venue: "धनश्री मंगल कार्यालय, वाई, महाराष्ट्र", dress: "पारंपरिक पोशाख" },
       map: "Wai, Maharashtra"
     }];
 
@@ -1497,7 +1497,7 @@
         h += '<article class="ev"><svg class="ic l"><use href="#feather"/></svg><h3 class="disp">' + x.name + '</h3>' +
           '<p><span class="k">' + t.date_k + '</span>' + x.date + '</p><p><span class="k">' + t.time_k + '</span>' + x.time + '</p>' +
           '<p><span class="k">' + t.venue_k + '</span>' + x.venue + '</p><p><span class="k">' + t.dress_k + '</span>' + x.dress + '</p>' +
-          '<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(e.map) + '">📍 ' + t.dir + '</a></article>'
+          '<a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/uEW8vSCnJhwq89VK8?g_st=ic">📍 ' + t.dir + '</a></article>'
       });
       document.getElementById("track").innerHTML = h;
     }
